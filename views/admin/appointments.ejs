@@ -1,0 +1,90 @@
+<%- include("navbar.ejs")%>
+
+<style>
+.table-wrap{
+   background:#fff;
+   padding:20px;
+   border-radius:10px;
+   box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+.table th{
+   background:#2b35b0;
+   color:white;
+   font-size:14px;
+}
+.table td{
+   font-size:13px;
+   vertical-align:middle;
+}
+.badge{
+   padding:6px 10px!important;
+   font-size:12px;
+}
+</style>
+
+<div class="content">
+    <h2 class="fw-bold">Appointments</h2>
+    <div class="row">
+        <div class="col-md-12 p-0">
+            <div class="table-wrap mt-3 p-0">
+               <table class="table table-bordered table-striped table-hover">
+                 <thead>
+                     <tr>
+                        <th>Action</th>
+                        <th>Sr</th>
+                        <th>Name</th>
+                        <th>Mobile</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Issue</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                      </tr>
+                 </thead>
+
+                 <tbody>
+                 <% data.map(function(val,i) { %>
+                    <tr>
+                        <td>
+                            <a href="/admin/delete/<%=val.id%>">
+                              <i class="fa-solid fa-trash fs-5" style="color: red;"></i>
+                            </a>
+                        </td>
+                        <td><%=1+i%></td>
+                        <td><%=val.name%></td> 
+                        <td><%=val.mobile%></td>
+                        <td><%=val.age%></td>
+                        <td><%=val.gender%></td>
+                        <td><%=val.issue%></td>
+                        <td><%=val.appointment_date%></td>
+                        <td><%=val.time_slot %></td>
+                        <td>
+                            <% if(val.status=='pending'){ %>
+                              <a href="/admin/approve/<%=val.id%>" class="badge bg-primary">Approve</a>
+                              <a href="/admin/cancel/<%=val.id%>" class="badge bg-danger">Cancel</a>
+                            <% } %>
+
+                            <% if(val.status=='approved'){ %>
+                              <a href="/admin/complete/<%=val.id%>" class="badge bg-success">Completed</a>
+                              <a href="/admin/cancel/<%=val.id%>" class="badge bg-warning text-dark">Cancel</a>
+                            <% } %>
+
+                            <% if(val.status=='completed'){ %>
+                                <span class="badge bg-success">Completed</span>
+                            <% } %>
+
+                            <% if(val.status=='cancelled'){ %>
+                                <span class="badge bg-danger">Cancelled</span>
+                            <% } %>
+                        </td>
+                    </tr>
+                 <% }) %>
+                 </tbody>
+               </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include("footer.ejs")%>

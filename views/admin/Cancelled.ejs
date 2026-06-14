@@ -1,0 +1,112 @@
+<%- include("navbar.ejs") %>
+
+<style>
+/* --- Page Styles --- */
+.content{
+    background:#f6f7fb;
+    min-height:90vh;
+    padding:20px;
+}
+
+/* Table Styles */
+.table-modern{
+    font-size:14px;
+    border-radius:10px;
+    overflow:hidden;
+}
+.table-modern thead tr{
+    background:linear-gradient(135deg,#f0f2f5,#e0e4e8);
+    color:#333;
+    font-weight:600;
+}
+.table-modern tbody tr:nth-child(even){
+    background:#f9f9f9;
+}
+.table-modern tbody tr:hover{
+    background:#ffdede;
+}
+.table-modern th, .table-modern td{
+    padding:10px;
+    text-align:center;
+}
+.badge{
+    font-size:12px;
+    padding:5px 8px;
+    border-radius:8px;
+    font-weight:600;
+    text-transform:capitalize;
+}
+
+/* Card */
+.card{
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+.card-header{
+    background:#fff !important;
+    font-weight:600;
+    border-bottom:1px solid #eee;
+    padding:12px 15px;
+}
+.card-body{
+    padding:12px 15px;
+}
+</style>
+
+<div class="content">
+    <h4 class="mb-3 fw-semibold">Cancelled Appointments</h4>
+
+    <div class="card">
+        <div class="card-header">Cancelled List</div>
+        <div class="card-body p-0">
+            <table class="table table-modern table-bordered mb-0">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Mobile</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Issue</th>
+                        <th>Appointment Date</th>
+                        <th>Time Slot</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <% if(data.length === 0){ %>
+                        <tr>
+                            <td colspan="9">No cancelled appointments found.</td>
+                        </tr>
+                    <% } else { %>
+                        <% data.forEach(item => { %>
+                            <tr>
+                                <td><%= item.name %></td>
+                                <td><%= item.mobile %></td>
+                                <td><%= item.age %></td>
+                                <td><%= item.gender %></td>
+                                <td><%= item.issue %></td>
+                                <td><%= item.appointment_date %></td>
+                                <td><%= item.time_slot %></td>
+                                <td>
+                                    <span class="badge bg-danger">Cancelled</span>
+                                </td>
+                                <td>
+                                    <a href="/admin/delete/<%= item.id %>" class="btn btn-sm btn-outline-danger">Delete</a>
+                                </td>
+                            </tr>
+                        <% }) %>
+                    <% } %>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<%- include("footer.ejs") %>

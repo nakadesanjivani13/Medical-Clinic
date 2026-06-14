@@ -1,0 +1,51 @@
+<%- include("navbar.ejs") %>
+
+<div class="content">
+
+<div class="container-fluid mt-5 pt-4">
+
+<!-- Update Department -->
+<div class="card shadow-sm border-0 rounded-4 mb-4">
+  <div class="card-header bg-primary text-white rounded-top-4">
+    <h4 class="mb-0 fw-semibold">Update Department</h4>
+  </div>
+
+  <div class="card-body py-4">
+
+    <form action="/admin/update_department" method="post" enctype="multipart/form-data">
+
+      <div class="row g-4">
+        
+        <div class="col-md-6">
+            <input type="hidden" name="dept_id" value="<%= view_dept[0].dept_id %>">
+          <label class="fw-semibold mb-2">Update Department Name</label>
+          <input type="text" name="dept_name"value="<%= view_dept[0].dept_name %>" class="form-control form-control-lg shadow-sm rounded-3">
+        </div>
+
+        <div class="col-md-6">
+          <label class="fw-semibold mb-2">Update Department Description</label>
+          <textarea name="dept_description" rows="2" class="form-control form-control-lg shadow-sm rounded-3">
+           <%= view_dept[0].dept_description %>
+          </textarea>
+        </div>
+
+      </div>
+
+      <div class="mt-4">
+        <img src="/<%= view_dept[0].dept_image %>" height="100px" width="100px"><br>
+        <label class="fw-semibold mb-2">Update Department Logo</label>
+        <input type="file" name="dept_image" accept="image/*" class="form-control form-control-lg shadow-sm rounded-3">
+      </div>
+
+      <div class="text-end mt-4">
+        <button type="submit" class="btn btn-success px-4 py-2 fw-semibold rounded-3 shadow-sm">
+          <i class="fa-solid fa-circle-plus me-1"></i> Save
+        </button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+<%- include("navbar.ejs") %>

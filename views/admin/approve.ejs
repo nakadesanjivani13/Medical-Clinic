@@ -1,0 +1,44 @@
+<%- include("navbar.ejs") %>
+
+<div class="content">
+  <h3 class="mb-4 fw-bold text-center">Approved Appointments</h3>
+
+  <% if(data.length === 0){ %>
+    <div class="alert alert-info text-center">
+      No approved appointments at the moment.
+    </div>
+  <% } else { %>
+    <div class="row g-4">
+
+      <% data.forEach(function(item){ %>
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm border-0 h-100">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="card-title"><i class="fa fa-user me-2"></i><%= item.name %></h5>
+                <span class="badge bg-success text-white">Approved</span>
+              </div>
+              <p class="mb-1"><i class="fa fa-calendar-days me-2"></i><%= item.appointment_date %></p>
+              <p class="mb-1"><i class="fa fa-clock me-2"></i><%= item.time_slot %></p>
+              <p class="mb-1"><i class="fa fa-phone me-2"></i><%= item.mobile %></p>
+              <p class="mb-3"><i class="fa fa-notes-medical me-2"></i><%= item.issue %></p>
+
+              <div class="d-flex justify-content-end">
+                <a href="/complete/<%= item.id %>" class="btn btn-primary btn-sm me-2">
+                  <i class="fa fa-check-circle"></i> Mark Complete
+                </a>
+                <a href="/cancel/<%= item.id %>" class="btn btn-danger btn-sm">
+                  <i class="fa fa-times"></i> Cancel
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      <% }) %>
+
+    </div>
+  <% } %>
+
+</div>
+
+<%- include("footer.ejs") %>

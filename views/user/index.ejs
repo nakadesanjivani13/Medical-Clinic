@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/favicon.png" type="">
+
+  <title> Orthoc </title>
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- fonts style -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- font awesome style -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+  <div class="hero_area">
+
+    <div class="hero_bg_box mt-5">
+      <img src="images/hero-bg.png" alt="">
+    </div>
+
+    <!-- header section strats -->
+    <header class="header_section" style="
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      width:100%;
+      background:#2b35b0;
+      z-index:1000;
+      padding:10px 0;
+    ">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="/">
+            <span>
+             SANJIVANI CLINIC
+            </span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+              <li class="nav-item active">
+                <a class="nav-link" href="/">Home <span class="sr-only">(current)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/about"> About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/departments">Departments</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/doctors">Doctors</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/contact">Contact Us</a>
+              </li>
+              <form class="form-inline">
+                <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
+                  <i class="fa fa-search" aria-hidden="true"></i>
+                </button>
+              </form>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+
+   <!-- slider section -->
+    <section class="slider_section ">
+      <div id="customCarousel1" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7">
+                  <div class="detail-box">
+                    <h1 style="color: #021732;">
+                      We Care for Your <span style="color: #fe0072;">Health</span> & Wellness
+                    </h1>
+                    <p>
+                      Our clinic provides comprehensive healthcare services with modern facilities, experienced doctors, and patient-centered treatment. We aim to offer accurate diagnosis, safe procedures, and compassionate care for every individual.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item ">
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7">
+                  <div class="detail-box">
+                    <h1 style="color: #021732;">
+                      Your <span style="color: #fe0072;">Health</span>, Our Priority
+                    </h1>
+                    <p>
+                      Our clinic follows strict hygiene standards, advanced sterilization, and government-approved medical protocols to ensure patient safety and quality treatment.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="container ">
+              <div class="row">
+                <div class="col-md-7">
+                  <div class="detail-box">
+                    <h1 style="color: #021732;">
+                      Quality <span style="color: #fe0072;">Health</span> you can trust
+                    </h1>
+                    <p>
+                      We emphasize long-term wellness and continuous follow-up to ensure complete recovery and better health outcomes.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <ol class="carousel-indicators">
+          <li data-target="#customCarousel1" data-slide-to="0" class="active"></li>
+          <li data-target="#customCarousel1" data-slide-to="1"></li>
+          <li data-target="#customCarousel1" data-slide-to="2"></li>
+        </ol>
+      </div>
+
+    </section>
+    <!-- end slider section -->
+  </div>
+
+
+  <!-- department section -->
+
+  <section class="department_section layout_padding">
+    <div class="department_container">
+      <div class="container ">
+        <div class="heading_container heading_center">
+          <h2>
+            Our Departments
+          </h2>
+          <p>
+            Asperiores sunt consectetur impedit nulla molestiae delectus repellat laborum dolores doloremque accusantium
+          </p>
+        </div>
+        <div class="row">
+          <% departments.map(function(val,i) { %>
+            <div class="col-md-3">
+            <div class="box ">
+              <div class="img-box">
+                <img src="/<%= val.dept_image %>" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  <%= val.dept_name %>
+                </h5>
+                <p>
+                  <%= val.dept_description %>
+                </p>
+              </div>
+            </div>
+          </div>
+          <% }) %>
+        </div>
+        <div class="btn-box">
+          <a href="/departments" style="background-color:#2b35b0; color: white;">
+            View All
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end department section -->
+
+  <!-- about section -->
+
+  <section class="about_section layout_margin-bottom">
+    <div class="container  ">
+      <div class="row">
+        <div class="col-md-6 ">
+          <div class="img-box">
+            <img src="/images/about-img.jpg" alt="">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="detail-box">
+            <div class="heading_container">
+              <h2>
+                About <span>Us</span>
+              </h2>
+            </div>
+            <p>
+              Dr. Neelam Yadav is the founder of Sanjivani Clinic, established with the commitment to delivering ethical, affordable, and compassionate healthcare services to people across the community. With a strong medical background and years of clinical experience, Dr. Neelam Yadav has consistently focused on patient-centered care, accurate diagnosis, preventive healthcare, and effective treatment protocols for both acute and chronic medical conditions.
+            </p>
+            <a href="/about" style="background-color:#2b35b0; color: white;">
+              Read More
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end about section -->
+
+  <!-- doctor section -->
+
+  <section class="doctor_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>
+          Our Doctors
+        </h2>
+        <p class="col-md-10 mx-auto px-0">
+          At Sanjivani Clinic, our team of doctors is committed to delivering high-quality and patient-centered healthcare. With expertise across various medical specialties, our doctors focus on accurate diagnosis, transparent treatment, and compassionate care.
+        </p>
+      </div>
+      <div class="row">
+        <% doctors.map(function(val,i) { %>
+         <div class="col-sm-6 col-lg-4 mx-auto">
+          <div class="box">
+            <div class="img-box">
+              <img src="/<%= val.image %>" alt="">
+            </div>
+            <div class="detail-box">
+              <h5>
+                <%= val.doctor_name %>
+              </h5>
+              <h6 class="">
+                Position : <%= val.position %>
+              </h6>
+              <h6 class="">
+                Specialization : <%= val.specialization %>
+              </h6>
+              <h6 class="">
+                Experience : <%= val.experience %>
+              </h6>
+              <h6 class="">
+                Qualification : <%= val.qualification %>
+              </h6>
+            </div>
+          </div>
+        </div>
+       <% }) %>
+        </div>
+      </div>
+      <div class="btn-box" >
+        <a href="/Doctors" style="background-color:#2b35b0;">
+          View All
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- end doctor section -->
+
+<style>
+  /* Hover effect for cards */
+  .hover-scale {
+    transition: all 0.3s ease;
+  }
+  .hover-scale:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+  }
+</style>
+  
+
+  <!-- client section -->
+
+  <section class="client_section layout_padding-bottom mt-4">
+    <div class="container">
+      <div class="heading_container heading_center ">
+        <h2>
+          Testimonial
+        </h2>
+      </div>
+      <div id="carouselExample2Controls" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-11 col-lg-10 mx-auto">
+                <div class="box">
+                  <div class="img-box">
+                    <img src="https://rksmhrnetworks.com/assets/images/testimonials/img3.jpg" alt="" />
+                  </div>
+                  <div class="detail-box">
+                    <div class="name">
+                      <h6>
+                        Ananya Deshmukh
+                      </h6>
+                    </div>
+                    <p>
+                      "Sanjivani Clinic stands out for its honest medical advice and patient-focused care. I visited for a routine health consultation and was impressed by the clear explanation of every detail. No unnecessary tests, no rushing, and completely transparent treatment. This level of ethics and professionalism is rare today. Highly recommended!"
+                    </p>
+                    <i class="fa fa-quote-left" aria-hidden="true"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-11 col-lg-10 mx-auto">
+                <div class="box">
+                  <div class="img-box">
+                    <img src="/images/client.jpg" alt="" />
+                  </div>
+                  <div class="detail-box">
+                    <div class="name">
+                      <h6>
+                        Rajiv joshi
+                      </h6>
+                    </div>
+                    <p>
+                      "We have been consulting at Sanjivani Clinic for our family’s general health check-ups for more than a year. The doctor is extremely kind, attentive, and patient while listening to concerns. What I appreciate the most is the preventive care approach—guidance on lifestyle, nutrition, and overall wellness, not just medication.
+                    </p>
+                    <i class="fa fa-quote-left" aria-hidden="true"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-11 col-lg-10 mx-auto">
+                <div class="box">
+                  <div class="img-box">
+                    <img src="https://deft360.com/wp-content/uploads/2016/01/Pooja-1-e1622323927868-350x350.jpg" alt="" />
+                  </div>
+                  <div class="detail-box">
+                    <div class="name">
+                      <h6>
+                       Kavita Sharma
+                      </h6>
+                    </div>
+                    <p>
+                      "My daughter had recurring fever and we had visited multiple clinics earlier without clarity. At Sanjivani Clinic, proper diagnosis was done in the first consultation itself. Treatment was effective and recovery was fast. The doctor made sure we felt comfortable and well informed throughout. Truly grateful!"
+                    </p>
+                    <i class="fa fa-quote-left" aria-hidden="true"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel_btn-container">
+          <a class="carousel-control-prev" href="#carouselExample2Controls" role="button" data-slide="prev">
+            <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="carousel-control-next" href="#carouselExample2Controls" role="button" data-slide="next" >
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact section -->
+ <section class="contact_section layout_padding" style="margin-top: -100px;">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          Appointment Form
+        </h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+    <div style="
+  max-width:600px;
+  margin:40px auto;
+  background:white;
+  padding:25px 30px;
+  border-radius:12px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.12);
+  border:1px solid #e6e6e6;
+  margin-top: -1px;
+">
+
+  <h4 style="margin-bottom:18px; font-weight:600; color:#2b35b0; text-align:center;">
+    Book Appointment
+  </h4>
+
+  <form action="/admin/review" method="post" style="width:100%;">
+    
+    <!-- Name + Mobile -->
+    <div style="display:flex; gap:12px; width:100%; margin-bottom:12px;">
+      <input type="text" name="name" placeholder="Full Name"
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;" required>
+
+      <input type="text" name="mobile" placeholder="Mobile Number"
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;" required>
+    </div>
+
+    <!-- Age + Gender -->
+    <div style="display:flex; gap:12px; width:100%; margin-bottom:12px;">
+      <input type="number" name="age" placeholder="Age"
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;" required>
+
+      <select name="gender" 
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <!-- Issue -->
+    <div style="margin-bottom:12px;">
+      <textarea name="issue" placeholder="Problem / Health Issue" 
+      style="width:100%; padding:10px 12px; border:1px solid #ccc; border-radius:6px; height:90px;"></textarea>
+    </div>
+
+    <!-- Appointment Date + Time Slot -->
+    <div style="display:flex; gap:12px; width:100%; margin-bottom:15px;">
+      <input type="date" name="appointment_date"
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;" required>
+
+      <select name="time_slot"
+      style="flex:1; padding:10px 12px; border:1px solid #ccc; border-radius:6px;">
+        <option value="">Preferred Time (Optional)</option>
+        <option>Morning</option>
+        <option>Afternoon</option>
+        <option>Evening</option>
+      </select>
+    </div>
+
+    <!-- Submit Button -->
+    <div style="text-align:center;">
+      <button type="submit"
+      style="
+        background:#2b35b0;
+        border:none;
+        padding:10px 25px;
+        color:white;
+        border-radius:6px;
+        font-weight:600;
+        cursor:pointer;
+        width:50%;
+      "
+      onmouseover="this.style.opacity='0.85'"
+      onmouseout="this.style.opacity='1'">
+        Submit
+      </button>
+    </div>
+  
+  </form>
+
+</div>
+
+        </div>
+        <div class="col-md-6">
+          <div class="map_container">
+            <div class="map">
+              <div id="googleMap"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end contact section -->
+
+  <!-- end client section -->
+
+
+<%- include("footer.ejs", { contact_us: contact_us }) %>
+

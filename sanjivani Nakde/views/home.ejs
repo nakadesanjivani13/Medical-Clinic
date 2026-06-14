@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Aureole - Luxury Redefined in Pune</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <main>
+        <!-- Hero Slider Section -->
+        <section class="hero-slider">
+            <div class="slider-container">
+                <div class="slider-track">
+                    <div class="slide active">
+                        <div class="slide-bg" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+                        <div class="slide-content">
+                            <h1 class="slide-title">Experience <span class="gold-text">Extraordinary</span></h1>
+                            <p class="slide-subtitle">Where every moment becomes a cherished memory</p>
+                            <div class="slide-buttons">
+                                <a href="/booking" class="btn-primary">Book Your Stay</a>
+                                <a href="/gallery" class="btn-secondary">Explore Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-bg" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+                        <div class="slide-content">
+                            <h1 class="slide-title">Culinary <span class="gold-text">Excellence</span></h1>
+                            <p class="slide-subtitle">Award-winning rooftop dining with panoramic city views</p>
+                            <div class="slide-buttons">
+                                <a href="/menu" class="btn-primary">Explore Menus</a>
+                                <a href="/events" class="btn-secondary">Private Dining</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-bg" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+                        <div class="slide-content">
+                            <h1 class="slide-title">Ultimate <span class="gold-text">Wellness</span></h1>
+                            <p class="slide-subtitle">Rejuvenate your mind, body, and soul at our luxury spa</p>
+                            <div class="slide-buttons">
+                                <a href="/wellness" class="btn-primary">Discover Spa</a>
+                                <a href="/booking" class="btn-secondary">Book Treatment</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Navigation Dots -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                
+                <!-- Slider Arrows -->
+                <button class="slider-arrow prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-arrow next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to discover</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+        
+        <!-- ========== NEW SECTION 1: EXPERIENCE COUNTERS ========== -->
+        <section class="experience-counters">
+            <div class="counters-container">
+                <div class="counter-item">
+                    <div class="counter-number" data-target="2012">0</div>
+                    <div class="counter-label">Established</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" data-target="5000">0</div>
+                    <div class="counter-label">Happy Guests</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" data-target="25">0</div>
+                    <div class="counter-label">Luxury Suites</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" data-target="15">0</div>
+                    <div class="counter-label">Awards Won</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Rooms Showcase -->
+        <section class="rooms-showcase">
+            <div class="section-header">
+                <span class="section-tag">Luxury Accommodations</span>
+                <h2>Experience Unparalleled <span class="gold-text">Comfort</span></h2>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-card-inner">
+                        <div class="room-front">
+                            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39" alt="Deluxe Room">
+                            <h3>Deluxe Room</h3>
+                        </div>
+                        <div class="room-back">
+                            <h4>Deluxe Room</h4>
+                            <p>400 sq.ft • King Bed • Bathtub</p>
+                            <a href="/booking">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-card-inner">
+                        <div class="room-front">
+                            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" alt="Premier Room">
+                            <h3>Premier Room</h3>
+                        </div>
+                        <div class="room-back">
+                            <h4>Premier Room</h4>
+                            <p>Upper floor • Eco wood walls</p>
+                            <a href="/booking">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-card-inner">
+                        <div class="room-front">
+                            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304" alt="O Suite">
+                            <h3>Aureole Suite</h3>
+                        </div>
+                        <div class="room-back">
+                            <h4>Aureole Suite</h4>
+                            <p>550 sq.ft • Living area</p>
+                            <a href="/booking">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-card-inner">
+                        <div class="room-front">
+                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Presidential Suite">
+                            <h3>Presidential Suite</h3>
+                        </div>
+                        <div class="room-back">
+                            <h4>Presidential Suite</h4>
+                            <p>1375 sq.ft • Private pantry</p>
+                            <a href="/booking">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+       
+           <!-- ... (Your existing Rooms Showcase section ends here) ... -->
+        </section>
+
+        <!-- ========== NEW SECTION 1: WORLD-CLASS AMENITIES (Inspired by Reference) ========== -->
+        <section class="premium-amenities">
+            <div class="section-header">
+                <span class="section-tag">Unwind & Indulge</span>
+                <h2>Premium <span class="gold-text">Facilities & Services</span></h2>
+                <p class="section-subtitle">Every detail designed for your comfort and pleasure</p>
+            </div>
+            <div class="amenities-premium-grid">
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Rooftop Dining</h3>
+                    <p>Addah & Harajuku restaurants with sweeping city views</p>
+                </div>
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>The Aureole Spa</h3>
+                    <p>In-room spa treatments and a full-service beauty salon</p>
+                </div>
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-swimmer"></i>
+                    </div>
+                    <h3>Infinity Pool</h3>
+                    <p>Temperature-controlled pool with loungers and bar service</p>
+                </div>
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fitness Centre</h3>
+                    <p>State-of-the-art equipment available 24/7</p>
+                </div>
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24/7 Concierge</h3>
+                    <p>Travel desk, car rentals, and airport shuttle</p>
+                </div>
+                <div class="amenity-premium-item">
+                    <div class="amenity-icon-bg">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                    <h3>EV Charging</h3>
+                    <p>Complimentary EV charging stations available</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== NEW SECTION 2: LOCATION & ATTRACTIONS (Inspired by Reference) ========== -->
+        <section class="location-showcase">
+            <div class="location-content-wrapper">
+                <div class="location-text">
+                    <span class="section-tag">Prime Address</span>
+                    <h2>In the Heart of <span class="gold-text">Koregaon Park</span></h2>
+                    <p class="location-description">Located in the most vibrant neighborhood of Pune, The Aureole puts you close to the city's best cultural, business, and leisure destinations.</p>
+                    
+                    <div class="distance-grid">
+                        <div class="distance-item">
+                            <i class="fas fa-fan"></i>
+                            <div>
+                                <h4>Osho Ashram</h4>
+                                <p>0.5 KM</p>
+                            </div>
+                        </div>
+                        <div class="distance-item">
+                            <i class="fas fa-landmark"></i>
+                            <div>
+                                <h4>Aga Khan Palace</h4>
+                                <p>2.9 KM</p>
+                            </div>
+                        </div>
+                        <div class="distance-item">
+                            <i class="fas fa-plane"></i>
+                            <div>
+                                <h4>Pune Airport</h4>
+                                <p>5.8 KM</p>
+                            </div>
+                        </div>
+                        <div class="distance-item">
+                            <i class="fas fa-shopping-bag"></i>
+                            <div>
+                                <h4>Ishanya Mall</h4>
+                                <p>5-min Drive</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="transport-info">
+                        <h4><i class="fas fa-car"></i> Transportation</h4>
+                        <ul>
+                            <li>Airport & Railway Transfers: Available on Request</li>
+                            <li>Complimentary On-site & Valet Parking</li>
+                            <li>Covered Parking Available</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="location-image">
+                    <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Koregaon Park, Pune">
+                    <div class="image-caption">Koregaon Park • Pune</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== NEW SECTION 3: CONTACT & CONNECT TEASER ========== -->
+        <section class="contact-teaser">
+            <div class="teaser-content">
+                <i class="fas fa-envelope-open-text"></i>
+                <h2>Plan Your <span class="gold-text">Stay</span></h2>
+                <p>Our dedicated team is here to assist you with reservations, special requests, or any inquiries you may have.</p>
+                <div class="teaser-buttons">
+                    <a href="/contact" class="btn-primary">Contact Us</a>
+                    <a href="/booking" class="btn-secondary">Book Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+</body>
+</html>

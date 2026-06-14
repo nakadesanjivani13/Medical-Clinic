@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clinic Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+  /* body {
+    background: linear-gradient(135deg, #e9f5ff, #d5eaff, #e9f8ff);
+    font-family: 'Poppins', sans-serif;
+    color: #95ccff;
+  } */
+
+  .sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    left: 0; top: 0;
+    padding: 22px;
+    border-right: 1px solid rgba(255,255,255,0.2);
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 0 18px 18px 0;
+    box-shadow: 8px 0 25px rgba(0, 110, 255, 0.12);
+  }
+
+  .sidebar a {
+    display: block;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    font-size: 15px;
+    text-decoration: none;
+
+
+    /* glass buttons */
+    background: rgba(255,255,255,0.25);
+    border-radius: 10px;
+    /* color: #084b7f; */
+    color: white !important;
+    font-weight: 500;
+    backdrop-filter: blur(10px);
+    transition: 0.25s;
+  }
+
+  .sidebar a:hover,
+  .active {
+    /* background: linear-gradient(120deg, #0aa6ff, #0086db, #00c1ff); */
+    color: white !important;
+    box-shadow: 0 6px 15px rgba(0,120,240,0.32);
+    transform: translateX(3px);
+  }
+
+  .content {
+    margin-left: 260px;
+    padding: 24px;
+    color: #073759;
+  }
+
+  /* Dashboard Card Glass */
+  .stat-card {
+    border-radius: 18px;
+    padding: 24px;
+    color: white;
+    /* background: linear-gradient(135deg,#009dff,#006bdd,#00cfff); */
+    box-shadow: 0 12px 30px rgba(0,120,255,0.25);
+    border: none;
+  }
+  .stat-title {
+    opacity: 0.85;
+    font-size: 13px;
+    letter-spacing: 0.4px;
+  }
+  .stat-value {
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  /* Card Design */
+  .card {
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(12px);
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 8px 18px rgba(0,80,180,0.10);
+    transition: 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0,110,255,0.20);
+  }
+
+  /* Badges refinement */
+  .badge {
+    border-radius: 8px;
+    font-size: 0.82rem;
+    padding: 0.35rem 0.55rem;
+  }
+
+  /* Sidebar heading branding */
+  /* .sidebar h4 {
+    font-weight: 700;
+    font-size: 19px;
+    background: linear-gradient(90deg,#008cff,#00a6ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 20px;
+  } */
+</style>
+
+
+</head>
+<body>
+
+<div class="sidebar" style="background-color: #228ffb;">
+  <h4 class="mb-4 text-white">Sanjivani Clinic</h4>
+
+<a class="d-flex justify-content-between align-items-center p-2" style="text-decoration:none; cursor:pointer;">
+  <span onclick="window.location='/admin'">
+    <i class="fa fa-dashboard me-2 "></i> Dashboard
+  </span>
+
+  <i class="fa fa-chevron-down" data-bs-toggle="collapse" data-bs-target="#menu1" style="cursor:pointer;"></i>
+</a>
+
+<div class="collapse ms-3"id="menu1">
+  <a href="/admin/pending " class="d-block p-2 text-primary">Pending</a>
+  <a href="/admin/approve " class="d-block p-2 ">Approve</a>
+  <a href="/admin/complete " class="d-block p-2 ">Complete</a>
+</div>
+ <a href="/admin/contact_us"><i class="fa fa-gear me-2 "></i> Contact Us</a>
+  <a href="/admin/appointments"><i class="fa fa-calendar-check me-2 "></i> Appointments</a>
+  <a href="/admin/doctors"><i class="fa fa-user-doctor me-2 "></i> Doctors</a>
+  <a href="/admin/departments"><i class="fa fa-star me-2 "></i> Departments</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

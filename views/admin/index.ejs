@@ -1,0 +1,159 @@
+<%- include("navbar.ejs") %>
+
+<style>
+.dash-card{
+    padding:14px 18px;
+    border-radius:12px;
+    color:white;
+    font-size:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+.dash-card small{font-size:11px;opacity:0.8;}
+.dash-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+}
+
+.total{background:linear-gradient(135deg,#6c63ff,#5147ff);}
+.pending{background:linear-gradient(135deg,#ffb84c,#f39c12);}
+.approved{background:linear-gradient(135deg,#2ecc71,#27ae60);}
+.completed{background:linear-gradient(135deg,#3498db,#2368c3);}
+.cancelled{background:linear-gradient(135deg,#e74c3c,#c0392b);}
+
+</style>
+
+<div class="content p-4" style="background:#f6f7fb; min-height:90vh;">
+
+<h4 class="fw-semibold mb-3">Dashboard</h4>
+
+<div class="row g-2 mb-4">
+
+    <div class="col-md">
+        <a href="/admin/appointments" style="text-decoration: none;">
+            <div class="dash-card total">
+            <div>
+                <div>Total</div>
+                <small>Total Appointments</small>
+            </div>
+            <h4><%= total %></h4>
+        </div></a>
+    </div>
+
+    <div class="col-md">
+        <a href="/admin/pending" style="text-decoration: none;">
+            <div class="dash-card pending">
+            <div>
+                <div>Pending</div>
+                <small>Awaiting Approval</small>
+            </div>
+            <h4><%= pending %></h4>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md">
+       <a href="/admin/approve" style="text-decoration: none;">
+         <div class="dash-card approved">
+            <div>
+                <div>Approved</div>
+                <small>Confirmed</small>
+            </div>
+            <h4><%= approved %></h4>
+        </div>
+       </a>
+    </div>
+
+    <div class="col-md">
+        <a href="/admin/complete" style="text-decoration: none;">
+            <div class="dash-card completed">
+            <div>
+                <div>Completed</div>
+                <small>Done Visits</small>
+            </div>
+            <h4><%= completed %></h4>
+        </div>
+        </a>
+    </div>
+
+    <div class="col-md">
+       <a href="/admin/Cancelled" style="text-decoration: none;">
+         <div class="dash-card cancelled">
+            <div>
+                <div>Cancelled</div>
+                <small>Rejected</small>
+            </div>
+            <h4><%= cancelled %></h4>
+        </div>
+       </a>
+    </div>
+
+</div>
+<div class="container mt-4">
+
+<div class="row">
+
+    <!-- Smaller Table -->
+    <div class="col-md-7 mb-5">
+        <div class="card shadow-sm" style="height:350px;">
+            <div class="card-header bg-white fw-bold">Recent Appointments</div>
+            <div class="card-body p-2">
+                <table class="table table-sm table-bordered">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% data.forEach(item => { %>
+                            <tr>
+                                <td><%= item.name %></td>
+                                <td><%= item.appointment_date %></td>
+                                <td><%= item.time_slot %></td>
+                                <td>
+                                    <span class="badge bg-warning text-dark"><%= item.status %></span>
+                                </td>
+                            </tr>
+                        <% }) %>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Calendar Improved, Compact -->
+    <div class="col-md-5 mb-5">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white fw-bold">Calendar</div>
+            <div class="card-body p-2">
+                <div id="calendar"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var calendarEl = document.getElementById('calendar');
+    var calendar = new FullCalendar.Calendar(calendarEl, {
+        height: 300,
+        initialView: 'dayGridMonth',
+        headerToolbar: {
+            left: 'prev,next',
+            center: 'title',
+            right: ''
+        },
+    });
+    calendar.render();
+});
+</script>
+
+<%- include("footer.ejs") %>

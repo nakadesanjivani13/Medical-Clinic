@@ -1,0 +1,68 @@
+<%- include("navbar.ejs")%>
+
+<div class="content">
+  <div class="container mt-4">
+
+    <div class="card shadow border-0 rounded-4 w-100">
+      <div class="card-header text-white rounded-top-4" style="background-color:#2b35b0;">
+        <h5 class="mb-0">Update Contact Information</h5>
+      </div>
+
+      <div class="card-body p-3">
+
+        <form action="/admin/update_contact" method="post">
+          <input type="hidden" name="info_id">
+
+          <div class="row">
+            <div class="col-md-6 mb-2">
+              <label class="fw-semibold small">Mobile Number</label>
+              <input type="text" name="info_mobile" value="<%= contact_info[0].info_mobile%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+
+            <div class="col-md-6 mb-2">
+              <label class="fw-semibold small">Email</label>
+              <input type="email" name="info_email" value="<%= contact_info[0].info_email%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+          </div>
+
+          <div class="row mb-2">
+            <div class="col-md-12">
+              <label class="fw-semibold small">Address</label>
+              <input type="text" name="address"value="<%= contact_info[0].address%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+          </div>
+
+          <hr class="my-2">
+
+          <h6 class="fw-semibold mb-2">Social Media Links</h6>
+
+          <div class="row">
+            <div class="col-md-4 mb-2">
+              <label class="fw-semibold small"><i class="fab fa-facebook text-primary"></i> Facebook</label>
+              <input type="text" name="facebook" value="<%= contact_info[0].facebook%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+
+            <div class="col-md-4 mb-2">
+              <label class="fw-semibold small"><i class="fab fa-youtube text-danger"></i> YouTube</label>
+              <input type="text" name="youtube"  value="<%= contact_info[0].youtube%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+
+            <div class="col-md-4 mb-3">
+              <label class="fw-semibold small"><i class="fab fa-linkedin text-primary"></i> LinkedIn</label>
+              <input type="text" name="linkedin"  value="<%= contact_info[0].linkedin%>" class="form-control form-control-sm rounded-3 shadow-sm">
+            </div>
+          </div>
+
+          <div class="text-end">
+            <button type="submit" class="btn btn-sm px-4 shadow-sm text-white" style="background-color:#2b35b0;">
+              Save Changes
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include("footer.ejs")%>

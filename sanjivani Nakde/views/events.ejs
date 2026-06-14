@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Celebrations | The Aureole</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <div class="events-header">
+        <h1>Celebrate in <span class="gold-text">Style</span></h1>
+        <p>Create unforgettable memories at The Aureole</p>
+    </div>
+    
+    <div class="events-intro">
+        <div class="events-intro-content">
+            <h2>Where Every Event Becomes a Masterpiece</h2>
+            <p>From intimate gatherings to grand celebrations, our venues offer the perfect backdrop for your special moments. With dedicated event planners, customizable menus, and world-class service, we ensure every detail is perfect.</p>
+        </div>
+    </div>
+    
+    <div class="events-grid">
+        <div class="event-card">
+            <div class="event-image">
+                <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3" alt="Wedding">
+                <div class="event-overlay">
+                    <span class="event-category">Weddings</span>
+                </div>
+            </div>
+            <div class="event-info">
+                <h3>Fairytale Weddings</h3>
+                <p>Exchange vows in our stunning venues with breathtaking views. Customized wedding packages including catering, decoration, and accommodation.</p>
+                <div class="event-features">
+                    <span><i class="fas fa-users"></i> Up to 500 guests</span>
+                    <span><i class="fas fa-champagne-glasses"></i> Custom catering</span>
+                </div>
+                <a href="/contact" class="event-btn">Inquire Now →</a>
+            </div>
+        </div>
+        
+        <div class="event-card">
+            <div class="event-image">
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-4.0.3" alt="Corporate Event">
+                <div class="event-overlay">
+                    <span class="event-category">Corporate</span>
+                </div>
+            </div>
+            <div class="event-info">
+                <h3>Corporate Excellence</h3>
+                <p>State-of-the-art meeting rooms, conference facilities, and business center. Perfect for conferences, team building, and client entertainment.</p>
+                <div class="event-features">
+                    <span><i class="fas fa-chalkboard-user"></i> AV equipment</span>
+                    <span><i class="fas fa-wifi"></i> High-speed WiFi</span>
+                </div>
+                <a href="/contact" class="event-btn">Plan Event →</a>
+            </div>
+        </div>
+        
+        <div class="event-card">
+            <div class="event-image">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3" alt="Private Dinner">
+                <div class="event-overlay">
+                    <span class="event-category">Private Dining</span>
+                </div>
+            </div>
+            <div class="event-info">
+                <h3>Intimate Gatherings</h3>
+                <p>Celebrate birthdays, anniversaries, or any special occasion with exclusive private dining experiences curated by our executive chef.</p>
+                <div class="event-features">
+                    <span><i class="fas fa-utensils"></i> Custom menu</span>
+                    <span><i class="fas fa-wine-glass"></i> Sommelier service</span>
+                </div>
+                <a href="/contact" class="event-btn">Book Now →</a>
+            </div>
+        </div>
+    </div>
+
+
+
+       <!-- Venue Gallery Section -->
+    <div class="venue-gallery">
+        <div class="section-header">
+            <span class="section-tag">Our Venues</span>
+            <h2>Explore Our <span class="gold-text">Spaces</span></h2>
+        </div>
+        <div class="gallery-showcase">
+            <div class="gallery-large">
+                <img src="https://renaissancebanquet.com/wp-content/uploads/2023/06/renaissance-venue-grand-ballroom-gallery-19.jpg" alt="Grand Ballroom">
+                <div class="gallery-caption">
+                    <h4>Grand Ballroom</h4>
+                    <p>Capacity: 500 guests</p>
+                </div>
+            </div>
+            <div class="gallery-small-group">
+                <div class="gallery-small">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Outdoor Lawn">
+                    <div class="gallery-caption">
+                        <h4>Outdoor Lawn</h4>
+                        <p>Capacity: 300 guests</p>
+                    </div>
+                </div>
+                <div class="gallery-small">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Private Room">
+                    <div class="gallery-caption">
+                        <h4>Private Dining Room</h4>
+                        <p>Capacity: 50 guests</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+
+      <div class="events-cta">
+        <h2>Ready to Plan Your Event?</h2>
+        <p>Our dedicated event team is here to bring your vision to life</p>
+        <a href="/contact" class="btn-primary">Contact Our Planners</a>
+    </div>
+    
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+</body>
+</html>

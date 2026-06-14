@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dining Excellence | The Aureole</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <div class="menu-hero">
+        <h1>Culinary <span class="gold-text">Masterpieces</span></h1>
+        <p>A journey through flavors that tell stories</p>
+    </div>
+    
+    <div class="menu-tabs">
+        <button class="tab-btn active" data-cuisine="indian">Aether - Indian</button>
+        <button class="tab-btn" data-cuisine="japanese">Zenith - Japanese</button>
+        <button class="tab-btn" data-cuisine="drinks">Signature Cocktails</button>
+    </div>
+    
+    <div class="menu-content">
+        <!-- Dynamic menu items loaded via JavaScript -->
+    </div>
+    
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+</body>
+</html>

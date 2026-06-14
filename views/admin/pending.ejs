@@ -1,0 +1,102 @@
+<%- include("navbar.ejs")%>
+
+<style>
+.table-wrap{
+   background:#fff;
+   padding:15px;
+   border-radius:10px;
+   box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+.table th{
+   background:#fec107;
+   color:white;
+   font-size:13px;
+}
+.table td{
+   font-size:12px;
+   vertical-align:middle;
+}
+.badge{
+   padding:5px 8px!important;
+   font-size:11px;
+   border-radius:6px;
+}
+.btn-sm{
+   padding:3px 6px!important;
+   font-size:11px;
+   border-radius:6px;
+}
+h3{
+   font-size:18px;
+}
+</style>
+
+<div class="content">
+    <h3 class="fw-bold">Pending Appointments</h3>
+
+    <div class="row">
+        <div class="col-md-12 p-0">
+            <div class="table-wrap mt-3 p-0">
+
+                <table class="table table-bordered table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th>Sr</th>
+                            <th>Name</th>
+                            <th>Mobile</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th>Issue</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <% if(data.length==0){ %>
+                            <tr>
+                                <td colspan="10" class="text-center text-muted py-2 small">
+                                    No Pending Appointments
+                                </td>
+                            </tr>
+                        <% } else { %>
+
+                        <% data.map(function(val,i){ %>
+                        <tr>
+                            <td><%= i+1 %></td>
+                            <td><%= val.name %></td>
+                            <td><%= val.mobile %></td>
+                            <td><%= val.age %></td>
+                            <td><%= val.gender %></td>
+                            <td><%= val.issue %></td>
+                            <td><%= val.appointment_date %></td>
+                            <td><%= val.time_slot %></td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">Pending</span>
+                            </td>
+
+                            <td>
+                                <a href="/admin/approve/<%= val.id %>" class="btn btn-success btn-sm me-1">
+                                    <i class="fa fa-check"></i> Approve
+                                </a>
+
+                                <a href="/admin/cancel/<%= val.id %>" class="btn btn-danger btn-sm">
+                                    <i class="fa fa-times"></i> Cancel
+                                </a>
+                            </td>
+                        </tr>
+                        <% }) %>
+                        <% } %>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<%- include("footer.ejs")%>

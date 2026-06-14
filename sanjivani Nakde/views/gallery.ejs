@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Aureole</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <div class="gallery-header">
+        <h1>Visual <span class="gold-text">Sanctuary</span></h1>
+        <p>A glimpse into our world of elegance</p>
+    </div>
+    
+    <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="rooms">Rooms</button>
+        <button class="filter-btn" data-filter="dining">Dining</button>
+        <button class="filter-btn" data-filter="amenities">Amenities</button>
+    </div>
+    
+    <div class="gallery-grid">
+        <div class="gallery-item" data-category="rooms">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39" alt="Luxury Room">
+            <div class="gallery-overlay">
+                <h3>Deluxe Suite</h3>
+                <p>Elegant comfort</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="rooms">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" alt="Premier Room">
+            <div class="gallery-overlay">
+                <h3>Premier Room</h3>
+                <p>Contemporary luxury</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="dining">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Rooftop Restaurant">
+            <div class="gallery-overlay">
+                <h3>Aether Rooftop</h3>
+                <p>Panoramic dining</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="dining">
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754" alt="Japanese Cuisine">
+            <div class="gallery-overlay">
+                <h3>Zenith Japanese</h3>
+                <p>Authentic flavors</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="amenities">
+            <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd" alt="Swimming Pool">
+            <div class="gallery-overlay">
+                <h3>Infinity Pool</h3>
+                <p>Relaxation redefined</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="amenities">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef" alt="Spa">
+            <div class="gallery-overlay">
+                <h3>The Aureole Spa</h3>
+                <p>Rejuvenate your senses</p>
+            </div>
+        </div>
+    </div>
+    
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+</body>
+</html>
